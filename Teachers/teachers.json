@@ -1,0 +1,152 @@
+[
+  {
+    "Name": "Ali",
+    "Age": 35,
+    "Subject": "Math"
+  },
+  {
+    "Name": "Sara",
+    "Age": 29,
+    "Subject": "Physics"
+  },
+  {
+    "Name": "Omar",
+    "Age": 40,
+    "Subject": "Chemistry"
+  },
+  {
+    "Name": "Nour",
+    "Age": 32,
+    "Subject": "Biology"
+  },
+  {
+    "Name": "Hassan",
+    "Age": 45,
+    "Subject": "English"
+  },
+  {
+    "Name": "Mona",
+    "Age": 28,
+    "Subject": "History"
+  },
+  {
+    "Name": "Samir",
+    "Age": 38,
+    "Subject": "Geography"
+  },
+  {
+    "Name": "Laila",
+    "Age": 31,
+    "Subject": "Computer Science"
+  },
+  {
+    "Name": "Fadi",
+    "Age": 42,
+    "Subject": "Philosophy"
+  },
+  {
+    "Name": "Yasmin",
+    "Age": 27,
+    "Subject": "Art"
+  },
+  {
+    "Name": "Mahmoud",
+    "Age": 50,
+    "Subject": "Arabic"
+  },
+  {
+    "Name": "Dina",
+    "Age": 33,
+    "Subject": "Music"
+  },
+  {
+    "Name": "Karim",
+    "Age": 36,
+    "Subject": "Physical Education"
+  },
+  {
+    "Name": "Rana",
+    "Age": 30,
+    "Subject": "French"
+  },
+  {
+    "Name": "Tamer",
+    "Age": 39,
+    "Subject": "Economics"
+  },
+  {
+    "Name": "Ali",
+    "Age": 35,
+    "Subject": "Math"
+  },
+  {
+    "Name": "Sara",
+    "Age": 29,
+    "Subject": "Physics"
+  },
+  {
+    "Name": "Omar",
+    "Age": 40,
+    "Subject": "Chemistry"
+  },
+  {
+    "Name": "Nour",
+    "Age": 32,
+    "Subject": "Biology"
+  },
+  {
+    "Name": "Hassan",
+    "Age": 45,
+    "Subject": "English"
+  },
+  {
+    "Name": "Mona",
+    "Age": 28,
+    "Subject": "History"
+  },
+  {
+    "Name": "Samir",
+    "Age": 38,
+    "Subject": "Geography"
+  },
+  {
+    "Name": "Laila",
+    "Age": 31,
+    "Subject": "Computer Science"
+  },
+  {
+    "Name": "Fadi",
+    "Age": 42,
+    "Subject": "Philosophy"
+  },
+  {
+    "Name": "Yasmin",
+    "Age": 27,
+    "Subject": "Art"
+  },
+  {
+    "Name": "Mahmoud",
+    "Age": 50,
+    "Subject": "Arabic"
+  },
+  {
+    "Name": "Dina",
+    "Age": 33,
+    "Subject": "Music"
+  },
+  {
+    "Name": "Karim",
+    "Age": 36,
+    "Subject": "Physical Education"
+  },
+  {
+    "Name": "Rana",
+    "Age": 30,
+    "Subject": "French"
+  },
+  {
+    "Name": "Tamer",
+    "Age": 39,
+    "Subject": "Economics"
+  }
+]

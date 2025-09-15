@@ -1,0 +1,14 @@
+D:\vs stuff\stuff\Teachers\bin\Debug\net8.0\Teachers.exe
+D:\vs stuff\stuff\Teachers\bin\Debug\net8.0\Teachers.deps.json
+D:\vs stuff\stuff\Teachers\bin\Debug\net8.0\Teachers.runtimeconfig.json
+D:\vs stuff\stuff\Teachers\bin\Debug\net8.0\Teachers.dll
+D:\vs stuff\stuff\Teachers\bin\Debug\net8.0\Teachers.pdb
+D:\vs stuff\stuff\Teachers\obj\Debug\net8.0\Teachers.GeneratedMSBuildEditorConfig.editorconfig
+D:\vs stuff\stuff\Teachers\obj\Debug\net8.0\Teachers.AssemblyInfoInputs.cache
+D:\vs stuff\stuff\Teachers\obj\Debug\net8.0\Teachers.AssemblyInfo.cs
+D:\vs stuff\stuff\Teachers\obj\Debug\net8.0\Teachers.csproj.CoreCompileInputs.cache
+D:\vs stuff\stuff\Teachers\obj\Debug\net8.0\Teachers.dll
+D:\vs stuff\stuff\Teachers\obj\Debug\net8.0\refint\Teachers.dll
+D:\vs stuff\stuff\Teachers\obj\Debug\net8.0\Teachers.pdb
+D:\vs stuff\stuff\Teachers\obj\Debug\net8.0\Teachers.genruntimeconfig.cache
+D:\vs stuff\stuff\Teachers\obj\Debug\net8.0\ref\Teachers.dll
